@@ -13,3 +13,13 @@ Github settings are read from the package.json which in turn generate an interna
 All package.json dist scripts do not publish (-p never) since the publishing process is done from the devops release pipeline.
 
 For macOS, a code-signing certificate is needed. For release this is already set up in the pipeline, for dev purposes, contact Claudio or Pablo for instructions.
+
+## Releases
+
+The releases are available on permanent links pointing always to latest:
+
+- Win - https://github.com/IgniteUI/app-builder-client/releases/latest/download/AppBuilder.exe
+- Mac - https://github.com/IgniteUI/app-builder-client/releases/latest/download/AppBuilder.dmg
+- Linux - https://github.com/IgniteUI/app-builder-client/releases/latest/download/AppBuilder.AppImage
+
+
